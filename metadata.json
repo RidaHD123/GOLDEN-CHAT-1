@@ -1,0 +1,8 @@
+{
+  "name": "GoldenChat",
+  "description": "A premium WhatsApp-like messaging application with a luxurious gold and black aesthetic, supporting English, French, and Arabic.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
